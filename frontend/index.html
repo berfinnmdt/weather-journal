@@ -1,0 +1,181 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Journal — Personal Weather Diary</title>
+  <meta name="description" content="Track weather for your favorite cities and keep a personal, private weather journal." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="landing">
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4.5" fill="#F59E0B"/><g stroke="#F59E0B" stroke-width="1.6" stroke-linecap="round"><line x1="12" y1="2" x2="12" y2="4.5"/><line x1="12" y1="19.5" x2="12" y2="22"/><line x1="4.2" y1="4.2" x2="6" y2="6"/><line x1="18" y1="18" x2="19.8" y2="19.8"/><line x1="2" y1="12" x2="4.5" y2="12"/><line x1="19.5" y1="12" x2="22" y2="12"/><line x1="4.2" y1="19.8" x2="6" y2="18"/><line x1="18" y1="6" x2="19.8" y2="4.2"/></g></svg>
+        </span>
+        <span class="brand-name">Weather Journal</span>
+      </a>
+      <nav class="nav-actions" id="nav-actions">
+        <a class="btn btn-ghost" href="#features">Features</a>
+        <a class="btn btn-primary" href="#auth" id="nav-cta">Sign in</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Your weather, your private notes</p>
+          <h1>Remember every day, <span class="accent">whatever the weather.</span></h1>
+          <p class="lead">Search real-time weather for any city, save personal notes, and track your moods over time. Your journal is private to you — always.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-lg" href="#auth" id="hero-cta">Get started free</a>
+            <p class="hero-note">No credit card. Your data stays yours.</p>
+          </div>
+          <div class="trust-row">
+            <span class="trust-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V7l-8-4-8 4v5c0 6 8 10 8 10z"/></svg>Private & secure</span>
+            <span class="trust-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>Real-time weather</span>
+            <span class="trust-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>Personal dashboard</span>
+          </div>
+        </div>
+        <div class="hero-panel" aria-hidden="true">
+          <div class="preview-card">
+            <div class="preview-top">
+              <span class="preview-dot"></span><span class="preview-dot"></span><span class="preview-dot"></span>
+              <span class="preview-title">Your dashboard</span>
+            </div>
+            <div class="preview-body">
+              <div class="preview-weather">
+                <div>
+                  <p class="pw-city">Istanbul, TR</p>
+                  <p class="pw-desc">Partly cloudy</p>
+                </div>
+                <p class="pw-temp">22°</p>
+              </div>
+              <div class="preview-stats">
+                <div class="ps-item"><span class="ps-num">12</span><span class="ps-label">Notes</span></div>
+                <div class="ps-item"><span class="ps-num">5</span><span class="ps-label">Cities</span></div>
+                <div class="ps-item"><span class="ps-num">18°</span><span class="ps-label">Avg temp</span></div>
+              </div>
+              <div class="preview-note">
+                <div class="pn-meta"><span class="pn-city">London</span><span class="pn-mood">calm</span></div>
+                <p class="pn-text">Walked by the Thames. Light rain, perfect thinking weather.</p>
+              </div>
+              <div class="preview-note muted">
+                <div class="pn-meta"><span class="pn-city">Ankara</span><span class="pn-mood">focused</span></div>
+                <p class="pn-text">Clear skies. Got a lot done today.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="container">
+        <p class="eyebrow center">Everything you need</p>
+        <h2 class="section-title">A simple journal, built around the weather.</h2>
+        <div class="feature-grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/><path d="M11 8v6M8 11h6"/></svg>
+            </div>
+            <h3>Live weather lookup</h3>
+            <p>Search any city worldwide and get real-time conditions powered by Open-Meteo.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+            </div>
+            <h3>Private notes</h3>
+            <p>Save a note with each weather snapshot. Only you can see, edit, or delete your entries.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.8"><path d="M3 3v18h18"/><path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3"/></svg>
+            </div>
+            <h3>Personal insights</h3>
+            <p>See your most-logged cities, moods, and average temperatures at a glance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="auth-section" id="auth">
+      <div class="container auth-grid">
+        <div class="auth-copy">
+          <p class="eyebrow">Your private space</p>
+          <h2>Create your journal in seconds.</h2>
+          <p class="lead">Sign up with a username and email. Your notes are tied to your account and protected by secure, server-side sessions.</p>
+          <ul class="check-list">
+            <li><span class="check">&#10003;</span> Passwords hashed with Argon2</li>
+            <li><span class="check">&#10003;</span> Session-protected API &amp; CSRF protection</li>
+            <li><span class="check">&#10003;</span> Per-user data isolation</li>
+          </ul>
+        </div>
+        <div class="auth-card">
+          <div class="auth-tabs">
+            <button class="auth-tab active" data-tab="login" id="tab-login">Sign in</button>
+            <button class="auth-tab" data-tab="register" id="tab-register">Create account</button>
+          </div>
+
+          <div id="auth-message" class="form-message" role="alert" aria-live="polite"></div>
+
+          <form id="login-form" class="auth-form" novalidate>
+            <label class="field">
+              <span>Username or email</span>
+              <input type="text" name="identifier" autocomplete="username" required placeholder="you@example.com" />
+            </label>
+            <label class="field">
+              <span>Password</span>
+              <input type="password" name="password" autocomplete="current-password" required placeholder="Your password" />
+            </label>
+            <button type="submit" class="btn btn-primary btn-block" id="login-btn">
+              <span class="btn-label">Sign in</span>
+              <span class="btn-spinner" aria-hidden="true"></span>
+            </button>
+          </form>
+
+          <form id="register-form" class="auth-form hidden" novalidate>
+            <label class="field">
+              <span>Username</span>
+              <input type="text" name="username" autocomplete="username" required placeholder="e.g. alex_23" minlength="3" maxlength="30" />
+              <small class="hint">3-30 characters: letters, numbers, underscore.</small>
+            </label>
+            <label class="field">
+              <span>Email</span>
+              <input type="email" name="email" autocomplete="email" required placeholder="you@example.com" />
+            </label>
+            <label class="field">
+              <span>Password</span>
+              <input type="password" name="password" autocomplete="new-password" required placeholder="At least 8 characters" minlength="8" />
+              <small class="hint">Min 8 characters, with a letter and a number.</small>
+            </label>
+            <button type="submit" class="btn btn-primary btn-block" id="register-btn">
+              <span class="btn-label">Create account</span>
+              <span class="btn-spinner" aria-hidden="true"></span>
+            </button>
+          </form>
+          <p class="auth-footnote">By continuing you agree to keep your credentials safe. This is a student demo project.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Weather Journal. Built as a secure full-stack demo.</p>
+      <p class="footer-meta">Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>.</p>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>`n  <script src="js/api.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
+
