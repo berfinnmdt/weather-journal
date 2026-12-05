@@ -12,7 +12,14 @@ def create_app(test_config=None):
     app = Flask(__name__, static_folder=None)
 
     app.config["SECRET_KEY"] = os.environ.get("FLASK_SECRET_KEY", "dev-insecure-change-me")
-    app.config["SQLALCHEMY_DATABASE_URI"] = os.environ.get("DATABASE_URL", "sqlite:///app.db")
+    db_url = os.environ.get("DATABASE_URL", "sqlite:///app.db")
+    # Ensure directory exists for absolute sqlite paths (e.g. /var/data/app.db on Render disk)
+    if db_url.startswith("sqlite:////"):
+        db_path = db_url.replace("sqlite:////", "/", 1)
+        db_dir = os.path.dirname(db_path)
+        if db_dir:
+            os.makedirs(db_dir, exist_ok=True)
+    app.config["SQLALCHEMY_DATABASE_URI"] = db_url
     app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
     app.config["JSON_SORT_KEYS"] = False
     app.config["PERMANENT_SESSION_LIFETIME"] = timedelta(hours=8)

@@ -1,0 +1,28 @@
+﻿services:
+  - type: web
+    name: weather-journal-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn run:app --bind 0.0.0.0:$PORT --workers 2
+    healthCheckPath: /api/health
+    envVars:
+      - key: FLASK_SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        value: sqlite:////var/data/app.db
+      - key: CORS_ORIGINS
+        value: https://berfinnmdt.github.io
+      - key: SESSION_COOKIE_SECURE
+        value: "true"
+      - key: SESSION_COOKIE_SAMESITE
+        value: "None"
+      - key: PYTHON_VERSION
+        value: "3.13.5"
+    # NOTE: Persistent disk requires a paid instance plan on Render.
+    # If you use a paid plan, uncomment the disk block below.
+    # disk:
+    #   name: weather-journal-data
+    #   mountPath: /var/data
+    #   sizeGB: 1
